@@ -1,0 +1,19 @@
+Package: californiaalw
+Type: Package
+Title: California Assisted Living Waiver Facility Data
+Version: 0.1.0
+Authors@R: person("Assaf", "Ichaki", email = "assaf@californiacarecompass.com", role = c("aut", "cre"))
+Description: Provides reproducible access to prepared public administrative
+    data on facilities participating in California's Medicaid Assisted Living
+    Waiver. Includes 1,224 facility records across 15 counties, licensed
+    capacity, public contact and geographic fields, county aggregates, and
+    statewide enrollment and waitlist context from the California Department
+    of Health Care Services.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+URL: https://californiacarecompass.com/data/california-alw-county-tracker-2026, https://github.com/asafichaki/californiaalw
+BugReports: https://github.com/asafichaki/californiaalw/issues
+

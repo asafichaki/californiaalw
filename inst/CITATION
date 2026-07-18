@@ -1,0 +1,13 @@
+citHeader("To cite the prepared California ALW data in publications, use:")
+
+bibentry(
+  bibtype = "Misc",
+  title = "California ALW Waitlist and County Availability Tracker 2026",
+  author = c(person(family = "California Care Compass")),
+  year = "2026",
+  url = paste0(
+    "https://californiacarecompass.com/data/",
+    "california-alw-county-tracker-2026"
+  ),
+  note = "Version 2026.1"
+)
