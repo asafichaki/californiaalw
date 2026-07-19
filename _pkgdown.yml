@@ -10,6 +10,9 @@ home:
     capacity, enrollment, and waitlist data.
 
 reference:
+  - title: Package
+    contents:
+      - californiaalw-package
   - title: Datasets
     contents:
       - alw_facilities
