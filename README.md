@@ -1,5 +1,8 @@
 # californiaalw
 
+[Package documentation](https://asafichaki.github.io/californiaalw/) ·
+[California ALW county tracker](https://californiacarecompass.com/data/california-alw-county-tracker-2026)
+
 `californiaalw` provides R access to prepared public records for facilities
 participating in California's Medicaid Assisted Living Waiver (ALW).
 
@@ -55,4 +58,3 @@ and [companion open-data repository](https://github.com/asafichaki/california-al
 The package code is MIT licensed. The prepared data are available under CC BY
 4.0; cite both DHCS as the original source and California Care Compass as the
 prepared version.
-

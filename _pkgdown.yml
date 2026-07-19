@@ -1,0 +1,22 @@
+url: https://asafichaki.github.io/californiaalw/
+
+template:
+  bootstrap: 5
+
+home:
+  title: California Assisted Living Waiver data for R
+  description: >
+    Reproducible access to California DHCS Assisted Living Waiver facility,
+    capacity, enrollment, and waitlist data.
+
+reference:
+  - title: Datasets
+    contents:
+      - alw_facilities
+      - alw_counties
+      - alw_metadata
+
+footer:
+  structure:
+    left: developed_by
+    right: built_with
